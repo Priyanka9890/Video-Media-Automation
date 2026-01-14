@@ -1,0 +1,9 @@
+file 'D:\python\create video\input\images\image1.jpeg'
+duration 5
+file 'D:\python\create video\input\images\image2.jpeg'
+duration 5
+file 'D:\python\create video\input\images\image3.jpeg'
+duration 5
+file 'D:\python\create video\input\images\image4.jpeg'
+duration 5
+file 'D:\python\create video\input\images\image1.jpeg'
