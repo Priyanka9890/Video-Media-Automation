@@ -159,21 +159,11 @@ output/final_video.mp4
 
 ---
 
-## One Improvement for Scale
-
-- Batch processing of multiple audio files
-- Parallel video generation
-- Cloud storage (S3 / GCS)
-- Metadata-driven video creation
-
----
-
 ## Conclusion
 
 This project demonstrates:
 - Realistic media automation
 - Safe validation and failure handling
-- Clear ownership of design decisions
 - Practical FFmpeg-based workflow
 
 ### 👨‍💻 Author
